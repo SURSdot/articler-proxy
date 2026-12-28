@@ -1,0 +1,13 @@
+{
+  "name": "articler-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Потоковый reverse-proxy и Telegram Bot API relay на Node.js для Hugging Face Spaces",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}
